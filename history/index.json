@@ -1,5 +1,5 @@
 {
- "updated": 1796144714,
+ "updated": 1796145014,
  "format": "ndjson; one record per beacon; sort by time when reading",
  "months": [
   {
