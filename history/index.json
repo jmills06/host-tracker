@@ -1,5 +1,5 @@
 {
- "updated": 1796265913,
+ "updated": 1796266220,
  "format": "ndjson; one record per beacon; sort by time when reading",
  "months": [
   {
@@ -59,23 +59,23 @@
   },
   {
    "month": "2026-12",
-   "points": 44,
+   "points": 45,
    "first": 1796083549,
-   "last": 1796251169,
+   "last": 1796266168,
    "hosts": {
-    "N8JRD": 6,
+    "N8JRD": 7,
     "W8KNX": 38
    }
   }
  ],
  "totals": {
-  "points": 4444,
+  "points": 4445,
   "hosts": {
    "K8JKU": 620,
-   "N8JRD": 1520,
+   "N8JRD": 1521,
    "W8KNX": 2304
   },
   "first": 1782866807,
-  "last": 1796251169
+  "last": 1796266168
  }
 }
