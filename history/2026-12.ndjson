@@ -67,3 +67,4 @@
 {"call":"N8JRD","time":1796336348,"lat":42.50717,"lng":-83.756,"speed":0.0,"course":56,"ssid":"N8JRD-3","alt":284.0,"path":"qAR,CHLSEA","comment":"147.040MHz C110 +060 Jim D - MachE EV","symbol":"/v"}
 {"call":"W8KNX","time":1796336584,"lat":42.21333,"lng":-83.68517,"speed":127.8,"course":179,"ssid":"W8KNX-9","alt":261.0,"path":"qAO,W8XM-11","symbol":"/j"}
 {"call":"W8KNX","time":1796336885,"lat":42.11733,"lng":-83.68267,"speed":124.1,"course":178,"ssid":"W8KNX-9","alt":216.0,"path":"WIDE1-1,qAR,N8HKU-5","symbol":"/j"}
+{"call":"N8JRD","time":1796337250,"lat":42.50717,"lng":-83.756,"speed":0.0,"course":56,"ssid":"N8JRD-3","alt":284.0,"path":"WIDE1-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - MachE EV","symbol":"/v"}
