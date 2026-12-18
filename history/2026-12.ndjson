@@ -549,3 +549,4 @@
 {"call":"N8JRD","time":1797622829,"lat":45.01817,"lng":-84.836,"speed":0.0,"course":155,"ssid":"N8JRD-1","alt":411.0,"path":"qAR,KB8NNU-1","comment":"146.820MHz T118 -060 Jim D - FTM500D","symbol":"/k"}
 {"call":"N8JRD","time":1797624031,"lat":45.01817,"lng":-84.836,"speed":0.0,"course":228,"ssid":"N8JRD-1","alt":408.0,"path":"WIDE1-1,qAR,KB8NNU-1","comment":"146.820MHz T118 -060 Jim D - FTM500D","symbol":"/k"}
 {"call":"W8KNX","time":1797631187,"lat":42.53367,"lng":-83.7565,"speed":0.0,"course":178,"ssid":"W8KNX-9","alt":242.0,"path":"qAR,CHLSEA","symbol":"/j"}
+{"call":"W8KNX","time":1797631428,"lat":42.5335,"lng":-83.7565,"speed":3.7,"course":172,"ssid":"W8KNX-9","alt":281.0,"path":"WIDE1-1,WIDE2-2,qAR,CHLSEA","symbol":"/j"}
