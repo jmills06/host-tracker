@@ -571,3 +571,4 @@
 {"call":"K8JKU","time":1797716635,"lat":42.71867,"lng":-83.438,"speed":20.4,"course":117,"ssid":"K8JKU-9","alt":307.0,"path":"WIDE1-1,WIDE2-1,qAR,K8DTX","comment":"everydayham.com","symbol":"/j"}
 {"call":"N8JRD","time":1797780307,"lat":45.01817,"lng":-84.83583,"speed":3.7,"course":147,"ssid":"N8JRD-1","alt":449.0,"path":"WIDE1-1,WIDE2-1,qAR,PETSKY","comment":"146.820MHz T118 -060 Jim D - FTM500D","symbol":"/k"}
 {"call":"N8JRD","time":1797780458,"lat":45.01783,"lng":-84.83633,"speed":1.9,"course":354,"ssid":"N8JRD-1","alt":491.0,"path":"qAR,PETSKY","comment":"146.820MHz T118 -060 Jim D - FTM500D","symbol":"/k"}
+{"call":"N8JRD","time":1797780759,"lat":45.01767,"lng":-84.83617,"speed":0.0,"course":206,"ssid":"N8JRD-1","alt":504.0,"path":"WIDE1-1,WIDE2-1,qAR,PETSKY","comment":"146.820MHz T118 -060 Jim D - FTM500D","symbol":"/k"}
