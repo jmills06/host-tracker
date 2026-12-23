@@ -663,3 +663,4 @@
 {"call":"W8KNX","time":1797977893,"lat":42.50083,"lng":-83.65367,"speed":29.6,"course":175,"ssid":"W8KNX-9","alt":379.0,"path":"WIDE1-1,WIDE2-2,qAR,N8JRD","symbol":"/j"}
 {"call":"W8KNX","time":1797978073,"lat":42.47533,"lng":-83.65233,"speed":22.2,"course":176,"ssid":"W8KNX-9","alt":297.0,"path":"qAR,N8JRD","symbol":"/j"}
 {"call":"N8JRD","time":1797991672,"lat":42.4505,"lng":-83.65983,"speed":0.0,"course":180,"ssid":"N8JRD-9","alt":269.0,"path":"WIDE1-1,WIDE2-1,qAR,N8JRD","comment":"Jim D- VX8DR - www.everydayham.com","symbol":"/["}
+{"call":"W8KNX","time":1798029082,"lat":42.47367,"lng":-83.65367,"speed":11.1,"course":180,"ssid":"W8KNX-9","alt":327.0,"path":"WIDE1-1,WIDE2-2,qAR,N8JRD","symbol":"/j"}
