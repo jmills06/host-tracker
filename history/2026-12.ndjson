@@ -759,3 +759,4 @@
 {"call":"N8JRD","time":1798229917,"lat":42.51683,"lng":-83.63717,"speed":0.0,"course":333,"ssid":"N8JRD-1","alt":346.0,"path":"WIDE1-1,WIDE2-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
 {"call":"W8KNX","time":1798238110,"lat":42.4835,"lng":-83.54933,"speed":13.0,"course":264,"ssid":"W8KNX-9","alt":316.0,"path":"WIDE1-1,WIDE2-2,qAR,CHLSEA","symbol":"/j"}
 {"call":"W8KNX","time":1798238203,"lat":42.48267,"lng":-83.5545,"speed":13.0,"course":210,"ssid":"W8KNX-9","alt":295.0,"path":"qAR,N8JRD","symbol":"/j"}
+{"call":"W8KNX","time":1798238504,"lat":42.46217,"lng":-83.604,"speed":83.3,"course":265,"ssid":"W8KNX-9","alt":251.0,"path":"WIDE1-1,qAR,N8JRD","symbol":"/j"}
