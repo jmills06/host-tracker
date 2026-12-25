@@ -753,3 +753,4 @@
 {"call":"N8JRD","time":1798224860,"lat":42.48167,"lng":-83.6525,"speed":72.2,"course":357,"ssid":"N8JRD-1","alt":285.0,"path":"WIDE1-1,WIDE2-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
 {"call":"N8JRD","time":1798225112,"lat":42.515,"lng":-83.6555,"speed":16.7,"course":34,"ssid":"N8JRD-1","alt":272.0,"path":"qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
 {"call":"N8JRD","time":1798225413,"lat":42.517,"lng":-83.63717,"speed":0.0,"course":344,"ssid":"N8JRD-1","alt":346.0,"path":"WIDE1-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
+{"call":"N8JRD","time":1798226014,"lat":42.517,"lng":-83.63717,"speed":0.0,"course":333,"ssid":"N8JRD-1","alt":353.0,"path":"qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
