@@ -810,3 +810,4 @@
 {"call":"W8KNX","time":1798406352,"lat":42.45567,"lng":-83.64217,"speed":5.6,"course":168,"ssid":"W8KNX-9","alt":374.0,"path":"qAR,N8JRD","symbol":"/j"}
 {"call":"W8KNX","time":1798406653,"lat":42.456,"lng":-83.6435,"speed":0.0,"course":187,"ssid":"W8KNX-9","alt":360.0,"path":"WIDE1-1,WIDE2-2,qAR,N8JRD","symbol":"/j"}
 {"call":"W8KNX","time":1798406913,"lat":42.455,"lng":-83.64483,"speed":5.6,"course":77,"ssid":"W8KNX-9","alt":293.0,"path":"WIDE1-1,WIDE2-2,qAR,N8JRD","symbol":"/j"}
+{"call":"W8KNX","time":1798407135,"lat":42.45667,"lng":-83.64517,"speed":7.4,"course":337,"ssid":"W8KNX-9","alt":281.0,"path":"qAR,N8JRD","symbol":"/j"}
