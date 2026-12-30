@@ -864,3 +864,4 @@
 {"call":"W8KNX","time":1798636282,"lat":42.535,"lng":-83.75717,"speed":0.0,"course":46,"ssid":"W8KNX-9","alt":400.0,"path":"WIDE1-1,WIDE2-2,qAR,W8MCV-10","symbol":"/j"}
 {"call":"W8KNX","time":1798637183,"lat":42.53483,"lng":-83.757,"speed":0.0,"course":350,"ssid":"W8KNX-9","alt":401.0,"path":"qAR,W8MCV-10","symbol":"/j"}
 {"call":"W8KNX","time":1798638385,"lat":42.53467,"lng":-83.75733,"speed":0.0,"course":342,"ssid":"W8KNX-9","alt":375.0,"path":"WIDE1-1,qAR,W8MCV-10","symbol":"/j"}
+{"call":"K8JKU","time":1798639409,"lat":42.725,"lng":-83.42917,"speed":29.6,"course":107,"ssid":"K8JKU-9","alt":296.0,"path":"WIDE1-1,WIDE2-1,qAR,N8QYQ-1","comment":"everydayham.com","symbol":"/j"}
