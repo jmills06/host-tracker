@@ -948,3 +948,4 @@
 {"call":"K8JKU","time":1798746289,"lat":42.71933,"lng":-83.43617,"speed":24.1,"course":287,"ssid":"K8JKU-9","alt":305.0,"path":"WIDE1-1,WIDE2-1,qAR,K8DTX","comment":"everydayham.com","symbol":"/j"}
 {"call":"W8KNX","time":1798759796,"lat":42.47333,"lng":-83.65233,"speed":31.5,"course":173,"ssid":"W8KNX-9","alt":344.0,"path":"qAR,N8JRD","symbol":"/j"}
 {"call":"W8KNX","time":1798760123,"lat":42.456,"lng":-83.65033,"speed":13.0,"course":87,"ssid":"W8KNX-9","alt":285.0,"path":"qAR,N8JRD","symbol":"/j"}
+{"call":"W8KNX","time":1798760405,"lat":42.47367,"lng":-83.6535,"speed":0.0,"course":285,"ssid":"W8KNX-9","alt":291.0,"path":"WIDE1-1,WIDE2-2,qAR,N8JRD","symbol":"/j"}
