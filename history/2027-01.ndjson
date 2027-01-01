@@ -19,3 +19,5 @@
 {"call":"W8KNX","time":1798831007,"lat":42.44533,"lng":-83.65117,"speed":7.4,"course":276,"ssid":"W8KNX-9","alt":287.0,"path":"WIDE1-1,WIDE2-2,qAR,N8QYQ-1","symbol":"/j"}
 {"call":"K8JKU","time":1798831162,"lat":42.81133,"lng":-83.52467,"speed":11.1,"course":156,"ssid":"K8JKU-9","alt":302.0,"path":"WIDE1-1,WIDE2-1,qAO,KC8VLG-10","comment":"everydayham.com","symbol":"/j"}
 {"call":"N8JRD","time":1798831174,"lat":42.4335,"lng":-83.59967,"speed":88.9,"course":266,"ssid":"N8JRD-1","alt":303.0,"path":"WIDE1-1,WIDE2-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
+{"call":"W8KNX","time":1798831308,"lat":42.44517,"lng":-83.651,"speed":1.9,"course":42,"ssid":"W8KNX-9","alt":280.0,"path":"qAR,N8JRD","symbol":"/j"}
+{"call":"N8JRD","time":1798831491,"lat":42.446,"lng":-83.65317,"speed":59.3,"course":266,"ssid":"N8JRD-1","alt":297.0,"path":"qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
