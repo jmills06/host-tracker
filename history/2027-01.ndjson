@@ -38,3 +38,4 @@
 {"call":"N8JRD","time":1798836296,"lat":42.45033,"lng":-83.65967,"speed":0.0,"course":135,"ssid":"N8JRD-1","alt":297.0,"path":"WIDE1-1,WIDE2-1,qAR,N8JRD","comment":"147.040MHz C110 +060 Jim D - FTM500D","symbol":"/k"}
 {"call":"K8JKU","time":1798836555,"lat":42.80083,"lng":-83.53,"speed":88.9,"course":114,"ssid":"K8JKU-9","alt":319.0,"path":"WIDE1-1,WIDE2-1,qAR,K8DTX","comment":"everydayham.com","symbol":"/j"}
 {"call":"K8JKU","time":1798836675,"lat":42.78317,"lng":-83.50217,"speed":85.2,"course":140,"ssid":"K8JKU-9","alt":328.0,"path":"WIDE1-1,WIDE2-1,qAO,KC8VLG-10","comment":"everydayham.com","symbol":"/j"}
+{"call":"K8JKU","time":1798837072,"lat":42.72683,"lng":-83.434,"speed":25.9,"course":193,"ssid":"K8JKU-9","alt":313.0,"path":"WIDE1-1,WIDE2-1,qAR,K8DTX","comment":"everydayham.com","symbol":"/j"}
